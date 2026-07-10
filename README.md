@@ -37,8 +37,10 @@ No backend or database is connected yet — this is a static front-end build, so
 └── profile.jpeg        # Profile picture used on the profile page
 
 ## Running It Locally
-
-No build tools or installs needed. Just clone the repo and open `index.html` in your browser.
+No build tools or installs needed. Just clone the repo and open `index.html` in your browser:
+git clone https://github.com/Lyson-Rampersad/student-connect.git
+cd student-connect
+open index.html
 
 ## Author
 
