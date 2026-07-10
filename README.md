@@ -22,7 +22,7 @@ The design leans on a dark navy and white palette to keep things clean and easy 
 - CSS3 (custom styling, no framework)
 - Vanilla JavaScript for form validation
 
-No backend or database is connected yet — this is a static front-end build, so data isn't actually saved anywhere yet (signing up or posting won't persist after a refresh). I did build it with occasional help from AI for debugging and small fixes.
+No backend or database is connected yet — this is a static front-end build, so data isn't actually saved anywhere yet (signing up or posting won't persist after a refresh). I also did receive occasional help from AI for debugging and small fixes.
 
 ## Project Structure
 
